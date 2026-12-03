@@ -1,6 +1,6 @@
-# Human-Like Roleplay Telegram Bot (Multi-Platform LLM + DeepSeek)
+# RP Telegram Bot Multi-Platform LLM
 
-An asynchronous Python Telegram roleplay bot built for natural, human-style texting with **DeepSeek** as the primary roleplay model and seamless multi-platform switching across **OpenAI, OpenRouter, Groq, Anthropic Claude, Google Gemini, Ollama, and custom OpenAI-compatible APIs**.
+An asynchronous Python Telegram roleplay bot built for natural, human-style texting with **DeepSeek** `by default` as the primary roleplay model and seamless multi-platform switching across **OpenAI, OpenRouter, Groq, Anthropic Claude, Google Gemini, Ollama, and custom OpenAI-compatible APIs**.
 
 ## Features
 
