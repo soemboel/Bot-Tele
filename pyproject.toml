@@ -1,0 +1,18 @@
+[project]
+name = "humanlike-roleplay-telegram-bot"
+version = "1.0.0"
+description = "Human-like streaming roleplay Telegram bot with multi-provider LLM support, memory, mood, and relationship tracking."
+requires-python = ">=3.11"
+dependencies = [
+    "python-telegram-bot>=22.6,<23.0",
+    "httpx>=0.28.0",
+    "python-dotenv>=1.0.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0", "pytest-asyncio>=0.24.0"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
